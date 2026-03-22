@@ -4,7 +4,7 @@
 
 This project implements a **Handwritten Digit Recognition System** using
 **Deep Learning**, specifically a **Convolutional Neural Network
-(CNN)**.\
+(CNN)**.
 It can classify digits (0--9) from images and supports both **desktop**
 and **web-based** interfaces.
 
@@ -13,13 +13,13 @@ and **web-based** interfaces.
 ## 📖 Abstract
 
 The goal of this project is to build a system capable of recognizing
-handwritten digits with high accuracy.\
-A CNN model is trained on datasets such as MNIST and USPS.\
+handwritten digits with high accuracy.
+A CNN model is trained on datasets such as MNIST and USPS.
 The system provides: - A user-friendly interface (Desktop/Web) -
 Real-time prediction support - Database logging for analysis
 
-Potential applications include: - Automated form processing\
-- Bank cheque verification\
+Potential applications include: - Automated form processing
+- Bank cheque verification
 - Postal code recognition
 
 ------------------------------------------------------------------------
@@ -28,20 +28,20 @@ Potential applications include: - Automated form processing\
 
 ### **1. Data Collection & Preprocessing**
 
--   Use MNIST or Kaggle datasets\
+-   Use MNIST or Kaggle datasets
 -   Resize, normalize, and remove noise from images
 
 ### **2. Model Development**
 
--   CNN model using TensorFlow/Keras\
--   Apply dropout, batch normalization\
+-   CNN model using TensorFlow/Keras
+-   Apply dropout, batch normalization
 -   Optimize accuracy through hyperparameter tuning
 
 ### **3. User Interface**
 
 #### **Desktop App (Tkinter/PyQt):**
 
--   Draw or upload digits\
+-   Draw or upload digits
 -   Display prediction + confidence score
 
 #### **Web App (Flask/Django):**
@@ -50,17 +50,17 @@ Potential applications include: - Automated form processing\
 
 ### **4. Real-Time Recognition**
 
--   Webcam/touch input digit capture\
+-   Webcam/touch input digit capture
 -   Real-time prediction display
 
 ### **5. Database Integration**
 
--   Store user images, predictions, logs\
+-   Store user images, predictions, logs
 -   SQLite/MySQL supported
 
 ### **6. Evaluation & Optimization**
 
--   Metrics: precision, recall, F1-score\
+-   Metrics: precision, recall, F1-score
 -   Use data augmentation for better performance
 
 ------------------------------------------------------------------------
@@ -73,16 +73,16 @@ Potential applications include: - Automated form processing\
 
 ### **Libraries**
 
--   TensorFlow/Keras\
--   OpenCV\
--   Pillow\
--   Flask/Django\
+-   TensorFlow/Keras
+-   OpenCV
+-   Pillow
+-   Flask/Django
 -   Tkinter / PyQt
 
 ### **Datasets**
 
--   MNIST\
--   USPS (Kaggle)\
+-   MNIST
+-   USPS (Kaggle)
 -   Kanji Handwritten Dataset
 
 ### **Database**
@@ -91,24 +91,24 @@ Potential applications include: - Automated form processing\
 
 ### **Pretrained Models (Optional)**
 
--   VGG16\
+-   VGG16
 -   ResNet
 
 ------------------------------------------------------------------------
 
 ## 🖥 Hardware Requirements
 
--   **CPU:** Intel i5 or Ryzen 5+\
--   **RAM:** Minimum 4GB\
--   **GPU:** Optional (helps training)\
+-   **CPU:** Intel i5 or Ryzen 5+
+-   **RAM:** Minimum 4GB
+-   **GPU:** Optional (helps training)
 -   **Storage:** Few hundred MB
 
 ------------------------------------------------------------------------
 
 ## 👩‍🏫 Supervisor
 
-**Madiha Faqir Hussain**\
-📧 madiha.hussain@vu.edu.pk\
+**Madiha Faqir Hussain**
+📧 madiha.hussain@vu.edu.pk
 💬 Skype: madiha.akhtar74
 
 ------------------------------------------------------------------------
@@ -147,6 +147,6 @@ Potential applications include: - Automated form processing\
 
 ## 🙌 Acknowledgments
 
--   MNIST dataset creators\
--   Kaggle dataset contributors\
+-   MNIST dataset creators
+-   Kaggle dataset contributors
 -   Virtual University Faculty
